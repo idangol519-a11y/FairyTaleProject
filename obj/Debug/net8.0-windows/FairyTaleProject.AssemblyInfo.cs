@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FairyTaleProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bfcc539aa5ded5d7eeb435a2cfa5abd39e75e890")]
 [assembly: System.Reflection.AssemblyProductAttribute("FairyTaleProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FairyTaleProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
